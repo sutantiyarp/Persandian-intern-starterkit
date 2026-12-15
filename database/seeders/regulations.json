@@ -1,0 +1,81 @@
+[
+    {
+        "title": "UU No. 1 Tahun 2024 (Perubahan Kedua UU ITE)",
+        "description": "Tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik.",
+        "badge": "Undang-Undang (ITE & Sertifikasi Elektronik)",
+        "file_meta": "PDF • 2.1 MB",
+        "key_points_title": "Poin Kunci:",
+        "key_points": [
+            "Pasal 13 & Pasal 13A: Penguatan Penyelenggara Sertifikasi Elektronik (PSrE), Tanda Tangan Elektronik (TTE), segel elektronik, autentikasi situs web, dan identitas digital.",
+            "Pasal 15 & Pasal 16: Kewajiban penyelenggaraan Sistem Elektronik secara andal, aman, serta menjaga keutuhan, keotentikan, dan kerahasiaan data elektronik.",
+            "Pasal 40 & Pasal 40A: Tanggung jawab pemerintah dalam menciptakan ekosistem digital yang aman serta perlindungan kepentingan umum dari penyalahgunaan informasi elektronik."
+        ],
+        "file_url": "/documents/uu-no-1-tahun-2024-ite.pdf",
+        "download_label": "Download PDF UU ITE",
+        "is_regional": false,
+        "sort_order": 1
+    },
+    {
+        "title": "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah",
+        "description": "Dasar hukum penyelenggaraan Urusan Pemerintahan Wajib bidang Persandian untuk pengamanan informasi pada Pemerintah Daerah Provinsi dan Kabupaten/Kota.",
+        "badge": "Undang-Undang (Urusan Persandian Daerah)",
+        "file_meta": "PDF • 1.7 MB",
+        "key_points_title": "Poin Kunci:",
+        "key_points": [
+            "Pasal 12 ayat (2) huruf p: Menetapkan Persandian sebagai Urusan Pemerintahan Wajib yang berkaitan dengan penyelenggaraan pemerintahan daerah.",
+            "Lampiran Huruf P (Bidang Persandian): Kewenangan Daerah Provinsi dalam penyelenggaraan persandian untuk pengamanan informasi Pemerintah Daerah provinsi.",
+            "Penetapan Pola Hubungan Komunikasi Sandi (PHKS) antar-perangkat daerah provinsi sebagai mandat langsung urusan persandian di daerah."
+        ],
+        "file_url": "/documents/uu-no-23-tahun-2014.pdf",
+        "download_label": "Download PDF UU 23/2014",
+        "is_regional": false,
+        "sort_order": 2
+    },
+    {
+        "title": "PermenPAN-RB No. 5 Tahun 2020",
+        "description": "Pedoman Manajemen Risiko Sistem Pemerintahan Berbasis Elektronik (SPBE) pada Instansi Pusat dan Pemerintah Daerah.",
+        "badge": "Manajemen Risiko SPBE (KemenPAN-RB)",
+        "file_meta": "PDF • 795 KB",
+        "key_points_title": "Poin Kunci:",
+        "key_points": [
+            "Kerangka Kerja & Proses Manajemen Risiko: penetapan konteks, identifikasi, analisis, evaluasi, hingga penanganan risiko terhadap layanan digital pemerintah.",
+            "Kategori Risiko Keamanan SPBE: mencakup mitigasi risiko atas kerahasiaan, keutuhan, dan ketersediaan pada Data & Informasi, Infrastruktur, Aplikasi, serta SDM.",
+            "Acuan penyusunan Dokumen Manajemen Risiko Keamanan Informasi dan penilaian Indeks SPBE bersama standar teknis BSSN."
+        ],
+        "file_url": "/documents/permenpan-rb-no-5-tahun-2020.pdf",
+        "download_label": "Download PDF PermenPAN-RB",
+        "is_regional": false,
+        "sort_order": 3
+    },
+    {
+        "title": "Peraturan BSSN No. 10 Tahun 2019",
+        "description": "Tentang Pelaksanaan Persandian untuk Pengamanan Informasi di Pemerintah Daerah Provinsi dan Kabupaten/Kota.",
+        "badge": "Regulasi BSSN (Nasional)",
+        "file_meta": "PDF • 216 KB",
+        "key_points_title": "Poin Kunci:",
+        "key_points": [
+            "Pasal 3 & Pasal 4: Penyelenggaraan persandian daerah dilaksanakan melalui penyusunan kebijakan, pengelolaan sumber daya, pengamanan Sistem Elektronik & informasi nonelektronik, penyediaan layanan keamanan informasi, serta penetapan Pola Hubungan Komunikasi Sandi (PHKS).",
+            "Pasal 17 & Pasal 22: Kewajiban penggunaan Sertifikat Elektronik (TTE) serta penyediaan layanan identifikasi kerentanan, penanganan insiden siber, literasi keamanan informasi, dan kontra penginderaan.",
+            "Pasal 24: Penetapan jaring komunikasi sandi internal pemerintah daerah yang menghubungkan antar perangkat daerah dan pimpinan daerah."
+        ],
+        "file_url": "/documents/perban-bssn-no-10-tahun-2019.pdf",
+        "download_label": "Download PDF Perban BSSN",
+        "is_regional": false,
+        "sort_order": 4
+    },
+    {
+        "title": "Pergub Jawa Timur No. 72 Tahun 2023",
+        "description": "Tentang Kedudukan, Susunan Organisasi, Uraian Tugas dan Fungsi Serta Tata Kerja (SOTK) Dinas Komunikasi dan Informatika Provinsi Jawa Timur.",
+        "badge": "SOTK Daerah (Jawa Timur)",
+        "file_meta": "PDF • 2.3 MB",
+        "key_points_title": "Poin Kunci:",
+        "key_points": [
+            "Pasal 17 huruf e: Bidang Persandian dan Keamanan Informasi merupakan salah satu bidang dalam struktur organisasi Dinas.",
+            "Pasal 154: Bidang Persandian dan Keamanan Informasi bertugas merumuskan dan melaksanakan kebijakan di bidang keamanan informasi serta menetapkan pola hubungan komunikasi sandi antar perangkat daerah provinsi."
+        ],
+        "file_url": "/documents/Pergub_Jatim_No_72_2023_Diskominfo.pdf",
+        "download_label": "Download PDF Pergub",
+        "is_regional": true,
+        "sort_order": 5
+    }
+]
